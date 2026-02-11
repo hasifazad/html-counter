@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "HTML Tag Analyzer",
+    "version": "1.0",
+    "description": "Counts HTML tags when button is clicked.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "HTML Tag Analyzer",
+        "default_icon": {
+            "32": "icons/icon32.png"
+        }
+    },
+    "icons": {
+        "32": "icons/icon32.png"
+    }
+}

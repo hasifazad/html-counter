@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Tag Analyzer</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 15px;
+            width: 320px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: #e2e8f0;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            background: #1e293b;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #334155;
+            padding: 8px;
+            text-align: left;
+        }
+
+        td {
+            padding: 6px 8px;
+            border-bottom: 1px solid #334155;
+        }
+
+        td:last-child {
+            text-align: right;
+        }
+
+        tr:hover {
+            background: #334155;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML Tag Analyzer</h1>
+
+    <button id="analyzeBtn">Analyze Page</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tag</th>
+                <th>Count</th>
+            </tr>
+        </thead>
+        <tbody id="result"></tbody>
+    </table>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
